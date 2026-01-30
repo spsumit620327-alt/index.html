@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HOTEL WISH PETALS GARDEN</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+header {
+  background: #111;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+section {
+  padding: 20px;
+  background: white;
+  margin: 15px;
+  border-radius: 8px;
+}
+
+.btn {
+  display: block;
+  text-align: center;
+  background: #25D366;
+  color: white;
+  padding: 15px;
+  margin: 10px 0;
+  text-decoration: none;
+  font-size: 18px;
+  border-radius: 5px;
+}
+
+.call {
+  background: #007bff;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>HOTEL WISH PETALS GARDEN</h1>
+  <p>Best Event Venue | Affordable Price</p>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p>
+    We provide the best event venue with full facilities.  
+    Book now for hassle-free arrangements and celebrations.
+  </p>
+</section>
+
+<section>
+  <h2>Quick Contact</h2>
+
+  <a class="btn" 
+     href="https://wa.me/919315635722?text=Hello%20I%20want%20to%20book%20HOTEL%20WISH%20PETALS%20GARDEN">
+     📲 Book on WhatsApp
+  </a>
+
+  <a class="btn call" href="tel:+919315635722">
+     📞 Call Now
+  </a>
+
+  <a class="btn" 
+     href="https://maps.app.goo.gl/QiyEdPEgCUmQbyAH7">
+     📍 View on Google Maps
+  </a>
+</section>
+
+<footer>
+  © 2026 HOTEL WISH PETALS GARDEN
+</footer>
+
+</body>
+</html>
