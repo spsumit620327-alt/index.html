@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Banquet Booking</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3');
+  background-size:cover;
+  background-position:center;
+  color:white;
+  text-align:center;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.container{
+  max-width:600px;
+  padding:30px;
+}
+
+h1{
+  font-size:38px;
+  margin-bottom:10px;
+}
+
+p{
+  font-size:18px;
+  opacity:0.9;
+  margin-bottom:25px;
+}
+
+.btn{
+  display:inline-block;
+  padding:15px 30px;
+  background:#25D366;
+  color:white;
+  text-decoration:none;
+  font-size:20px;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#1ebe5d;
+  transform:scale(1.05);
+}
+
+.footer{
+  margin-top:30px;
+  font-size:14px;
+  opacity:0.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Shadi Recharge Banquet Hall</h1>
+  <p>Instant booking & enquiry on WhatsApp  
+  Click below to reserve your date now</p>
+
+  <a class="btn"
+  href="https://wa.me/919999999999?text=Hello%20I%20want%20to%20book%20the%20banquet"
+  target="_blank">
+  📲 Book on WhatsApp
+  </a>
+
+  <div class="footer">
+    Elegant venue • Wedding • Reception • Events
+  </div>
+</div>
+
+</body>
+</html>
